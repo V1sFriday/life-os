@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "kind": "repository import verification",
+  "version": "0.1.5",
+  "signing_material_present": false,
+  "main_kotlin_matches_published_source_except_trailing_whitespace": true,
+  "schema_unchanged": true,
+  "builds": [
+    "assembleDebug (independent preview)",
+    "assembleDebugAndroidTest",
+    "testDebugUnitTest",
+    "lintDebug"
+  ],
+  "unit": {
+    "tests": 32,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "repository_device_tests": {
+    "device": "API 37 emulator",
+    "class": "cn.lifeos.app.RepositoryTest",
+    "tests": 12,
+    "failures": 0
+  },
+  "lint": {
+    "errors": 0,
+    "existing_warnings": 6
+  },
+  "website_build": {
+    "success": true,
+    "public_files": 14,
+    "uploaded": false
+  },
+  "markdown_relative_links": "PASS"
+}
