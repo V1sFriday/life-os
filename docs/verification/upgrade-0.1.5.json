@@ -1,0 +1,25 @@
+{
+  "from_version": "0.1.4",
+  "to_version": "0.1.5",
+  "code": 6,
+  "device": "API 37 emulator-5554",
+  "method": "live Cloudflare HTTPS -> app verifier -> Android package installer -> JSON export comparison",
+  "equal": {
+    "categories": true,
+    "todos": true,
+    "entries": true,
+    "preferences": true
+  },
+  "counts": {
+    "categories": 7,
+    "todos": 1,
+    "entries": 5
+  },
+  "package_details": [
+    "versionCode=6 minSdk=26 targetSdk=37",
+    "versionName=0.1.5",
+    "installerPackageName=com.google.android.packageinstaller"
+  ],
+  "result": "PASS",
+  "network_path": "Temporary loopback CONNECT tunnel; Android still validates Cloudflare TLS end-to-end. Direct emulator transfer was slow; no physical-device speed claim."
+}

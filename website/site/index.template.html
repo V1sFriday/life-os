@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="LIFE OS，一款免费分享的原生安卓时间管理工具。本地记录时间、安排四象限待办、开始专注。">
+  <meta name="theme-color" content="#f4f7fa"><title>LIFE OS · 把每一天，过成自己的节奏</title>
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css?v={{VERSION}}">
+  <script src="/app.js?v={{VERSION}}" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<canvas id="contours" aria-hidden="true"></canvas>
+<header class="shell site-header">
+  <a href="/" class="brand" aria-label="LIFE OS 首页"><img src="/assets/icon.svg" width="34" height="34" alt=""><span>LIFE OS</span></a>
+  <nav aria-label="主要导航"><a href="#install">安装与更新</a><a href="/privacy.html">隐私与数据</a></nav>
+</header>
+<main id="main" class="shell">
+  <section class="hero" aria-labelledby="title">
+    <div class="intro">
+      <h1 id="title">让每一天，<br>有自己的节奏。</h1>
+      <p class="lead">记录时间的去向，安排事情的轻重，<br class="desktop-break">为眼前的事留一段专注。</p>
+      <p class="principles">原生安卓 · 本地保存 · 免费分享</p>
+    </div>
+    <aside class="download-panel" id="download" aria-labelledby="download-title">
+      <img class="app-icon" src="/assets/icon.svg" width="76" height="76" alt="LIFE OS 应用图标">
+      <h2 id="download-title">LIFE OS</h2>
+      <p class="version">Android 版 {{VERSION}}</p>
+      <a class="button primary" href="{{APK_PATH}}" download="LIFE-OS-{{VERSION}}.apk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        下载 Android 安装包
+      </a>
+      <p class="file-meta">{{SIZE}} MiB · Android 8.0 及以上</p>
+      <a class="quiet-link" href="#install">首次安装与覆盖升级说明</a>
+      <details class="verify"><summary>查看安装包校验信息</summary><p>SHA-256</p><code>{{SHA256}}</code><a href="/SHA256SUMS.txt" download>下载校验文件</a></details>
+    </aside>
+  </section>
+  <section class="features" aria-label="LIFE OS 的主要功能">
+    <article><h2>看见时间的去向</h2><p>白天每两小时回顾。补记刚才做过的事，按日或按周查看时间分布。</p></article>
+    <article><h2>理清事情的轻重</h2><p>用四象限安排待办，设定计划时刻与预计耗时，保留调整的余地。</p></article>
+    <article><h2>专注眼前这一件</h2><p>自由计时或设置目标时长。暂停不计入投入，保存后自动汇入时间记录。</p></article>
+  </section>
+  <section class="instructions" id="install" aria-labelledby="install-title">
+    <div><h2 id="install-title">从安装开始</h2><p class="muted">无需账号，打开就能记录。</p></div>
+    <div class="reading-column">
+      <ol class="steps">
+        <li><h3>下载并打开 APK</h3><p>在安卓手机上打开本页下载的安装包，按系统提示允许此次安装来源，再确认安装。</p></li>
+        <li><h3>按需要开启提醒</h3><p>进入设置开启通知和准时提醒。你也可以先使用记录、待办和计时，再决定是否开启提醒。</p></li>
+        <li><h3>更新时直接覆盖安装</h3><p>新版本沿用原签名，覆盖安装保留记录。卸载或清除应用数据会删除本地记录，重要数据可先导出 JSON 备份。</p></li>
+      </ol>
+      <h3 class="subheading">之后怎样更新？</h3>
+      <p>本版已经预设更新地址。在「设置 → 应用更新」检查新版本，再由你确认下载和安装。自动检查默认关闭，可自行开启；开启后每天最多在前台检查一次。</p>
+      <h3 class="subheading">更新会替换我的分类吗？</h3>
+      <p>不会。通用预设仅用于首次使用；已有分类、名称、颜色和归档状态会保留，历史记录仍关联原分类。你可以在「设置 → 管理活动分类与颜色」自行调整。恢复备份时采用备份中的分类。</p>
+      <details class="legacy"><summary>已安装 0.1.2？查看更新方法</summary><p>可以下载本页新版覆盖安装；也可以在旧版的「设置 → 应用更新 → 设置更新来源」填入下面的地址，再检查更新。</p><label for="update-url">更新地址</label><div class="copy-row"><input id="update-url" value="{{UPDATE_URL}}" readonly spellcheck="false"><button type="button" class="button secondary" id="copy-url">复制地址</button></div><p id="copy-status" class="muted" role="status"></p></details>
+    </div>
+  </section>
+  <section class="release-section" id="releases" aria-labelledby="release-title">
+    <div><h2 id="release-title">这一版的变化</h2><p class="muted">{{VERSION}} · {{DATE}}</p></div>
+    <div class="reading-column"><ul class="release-notes">{{NOTES_HTML}}</ul><p class="muted">生活记录继续保存在手机本地。检查更新不上传活动名称、备注或待办。</p></div>
+  </section>
+</main>
+<footer class="shell site-footer"><span>LIFE OS · 个人项目，免费分享</span><div><a href="/privacy.html">隐私与数据</a><a href="/licenses/font-OFL.txt">字体许可</a><a href="https://github.com/V1sFriday/life-os" target="_blank" rel="noopener noreferrer">联系发布者（GitHub）</a><button id="motion-toggle" type="button" aria-pressed="true">关闭背景动态</button></div></footer>
+</body></html>

@@ -1,0 +1,6 @@
+# Copy to signing.properties locally and fill in your private values.
+# Never commit signing.properties or the keystore.
+storeFile=signing/life-os.jks
+storePassword=CHANGE_ME
+keyAlias=life-os
+keyPassword=CHANGE_ME

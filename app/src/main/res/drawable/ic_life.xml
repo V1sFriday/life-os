@@ -1,0 +1,5 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+<!-- Canonical LIFE OS mark. Launch and website assets reuse this geometry. -->
+<path android:fillColor="#E8EFF6" android:pathData="M13,0H35A13,13 0,0 1,48,13V35A13,13 0,0 1,35,48H13A13,13 0,0 1,0,35V13A13,13 0,0 1,13,0Z"/>
+<path android:fillColor="@android:color/transparent" android:strokeColor="#425A73" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M34,12A16,16 0,1 1,12,13M24,12v13l8,5"/>
+</vector>

@@ -1,0 +1,20 @@
+name: 问题反馈
+description: 报告实际遇到的问题
+body:
+  - type: markdown
+    attributes:
+      value: 请勿上传签名文件、访问令牌或包含私人生活记录的完整备份。
+  - type: input
+    id: version
+    attributes:
+      label: 应用与 Android 版本
+      placeholder: 例如 LIFE OS 0.1.5，Android 16
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤与实际结果
+      description: 说明预期行为和出现的问题，可附已去除私人信息的截图。
+    validations:
+      required: true

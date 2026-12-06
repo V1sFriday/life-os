@@ -1,0 +1,2 @@
+fonttools==4.25.0
+Pillow==9.2.0

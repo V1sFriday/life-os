@@ -1,0 +1,12 @@
+{
+  "format": "life-os-update",
+  "schemaVersion": 1,
+  "packageName": "cn.lifeos.app",
+  "versionCode": 6,
+  "versionName": "0.1.5",
+  "minSdk": 26,
+  "apkUrl": "https://life-os-daily.pages.dev/releases/0.1.5/LIFE-OS-0.1.5.apk",
+  "sizeBytes": 23031127,
+  "sha256": "92cbfd333870649e6f18bbd11ae14f3d7e54428397eea20729aec3366da63cdf",
+  "releaseNotes": "全新淡蓝色界面：更轻的磨砂按钮，加入按压与松开反馈，等高线流动稍微加快。\n启动画面短暂停留后自动进入，无需按钮；后台返回和未结束计时恢复不重播，统一圆角方形标记。\n修复保存成功提示文字不清晰的问题，设置弹窗内也能看到结果。\n活动分类配色由 7 种增加到 18 种；已有分类、颜色和时间记录保留。\n专注时长合并全部计时记录及学习、科研、创业项目的补记，同一条记录只计算一次。\n统计页精简为时间总量、专注投入、分类分布和记录；四象限仅用于待办安排。"
+}

@@ -1,0 +1,43 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+**/build/
+**/local.properties
+.idea/
+.vscode/
+*.iml
+.externalNativeBuild/
+.cxx/
+
+# Private signing material and credentials
+signing/
+**/signing.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+.env
+.env.*
+
+# Generated distribution files and local records
+artifacts/
+release-output/
+website/dist/
+website/deployment.json
+/verification/
+backups/
+work/
+*.apk
+*.aab
+*.apks
+*.zip
+*.db
+*.db-wal
+*.db-shm
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

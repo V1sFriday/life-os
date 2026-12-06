@@ -1,0 +1,9 @@
+<resources><style name="Theme.Life" parent="android:style/Theme.Material.Light.NoActionBar">
+<item name="android:fontFamily">serif</item><item name="android:windowLightStatusBar">true</item>
+<item name="android:colorAccent">#6B946A</item>
+<item name="android:windowActionModeOverlay">true</item><item name="android:windowBackground">@color/launch_paper</item>
+</style>
+<style name="Theme.Life.Starting" parent="Theme.Life">
+    <item name="android:windowBackground">@drawable/launch_background</item>
+</style>
+</resources>
