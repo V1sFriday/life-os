@@ -56,9 +56,23 @@ val Song = FontFamily(
 @Composable fun Modifier.glass(radius: Int = 24, tint: Color? = null, button: Boolean = false, pressAmount: Float = 0f): Modifier {
     val style=LocalSurfaceStyle.current
     val shape=RoundedCornerShape(radius.dp)
+    // Category and quadrant cards supply their own color strength; keep the
+    // quieter opacity reserved for neutral panels and transparent buttons.
+    val fillTint=when {
+        button -> (tint ?: style.glassTint).copy(alpha=.03f)
+        tint != null -> tint
+        else -> style.glassTint.copy(alpha=.055f)
+    }
+    val coloredCard=tint != null && !button
+    // Restore the original translucent card wash: the category color blooms
+    // through its middle, while the ends stay light instead of uniformly dyed.
+    val colorWash=remember(coloredCard,fillTint) {
+        if(coloredCard) Brush.linearGradient(listOf(Color.White.copy(alpha=.62f),fillTint,Color.White.copy(alpha=.21f))) else null
+    }
     return this.shadow(style.shadow.dp,shape,ambientColor=style.primaryBottom.copy(alpha=.12f),spotColor=style.primaryBottom.copy(alpha=.16f))
         .clip(shape)
-        .frostedFill((tint ?: style.glassTint).copy(alpha=if(button) .03f else .055f),milk=if(button) .065f else .13f,sheen=if(button) 0f else .11f)
+        .frostedFill(fillTint,milk=if(button) .065f else if(coloredCard) 0f else .13f,sheen=if(button) 0f else .11f,colorWash=colorWash)
+        .then(if(coloredCard) Modifier.border(1.dp,Brush.linearGradient(listOf(Color.White.copy(alpha=.95f),Color.White.copy(alpha=.25f))),shape) else Modifier)
         .then(if(button) Modifier.buttonMaterial(radius.dp,pressAmount=pressAmount) else Modifier)
 }
 

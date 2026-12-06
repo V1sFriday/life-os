@@ -1,0 +1,12 @@
+{
+  "format": "life-os-update",
+  "schemaVersion": 1,
+  "packageName": "cn.lifeos.app",
+  "versionCode": 7,
+  "versionName": "0.1.6",
+  "minSdk": 26,
+  "apkUrl": "https://life-os-daily.pages.dev/releases/0.1.6/LIFE-OS-0.1.6.apk",
+  "sizeBytes": 23028795,
+  "sha256": "2127f09592f98cd916c89f719bea9321224f734c2f7900a6bc1b5dc76f333d1c",
+  "releaseNotes": "修复系统启动图标页与应用启动页叠加，只保留圆角方形 Logo 的自动进入画面。\n恢复活动记录和四象限的浅色半透明卡片，分类色柔和晕染，背景等高线可透见。\n保留淡蓝背景、磨砂透明按钮、现有分类配色和历史记录。"
+}

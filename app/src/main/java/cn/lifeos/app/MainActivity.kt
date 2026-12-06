@@ -25,11 +25,9 @@ class MainActivity : ComponentActivity() {
                     return true
                 }
             })
-            splashScreen.setOnExitAnimationListener { splash ->
-                if(android.animation.ValueAnimator.areAnimatorsEnabled())
-                    splash.animate().alpha(0f).setDuration(160).withEndAction {splash.remove()}.start()
-                else splash.remove()
-            }
+            // Compose owns the single branded presentation. Remove the same-color
+            // OS starting surface at the first drawable frame, without a second fade.
+            splashScreen.setOnExitAnimationListener { splash -> splash.remove() }
         }
         enableEdgeToEdge()
         if(savedInstanceState==null) handleIntent(intent)

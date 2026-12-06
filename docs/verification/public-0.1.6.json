@@ -1,0 +1,91 @@
+{
+  "base": "https://life-os-daily.pages.dev",
+  "version": "0.1.6",
+  "sha256": "2127f09592f98cd916c89f719bea9321224f734c2f7900a6bc1b5dc76f333d1c",
+  "apk_bytes": 23028795,
+  "checks": {
+    "/": {
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=300"
+    },
+    "/updates/stable.json": {
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "cache": "no-store"
+    },
+    "/releases/0.1.6/LIFE-OS-0.1.6.apk": {
+      "status": 200,
+      "type": "application/vnd.android.package-archive",
+      "cache": "public, max-age=31536000, immutable"
+    },
+    "/privacy.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/assets/icon.svg": {
+      "status": 200,
+      "type": "image/svg+xml",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/assets/button-grain.png": {
+      "status": 200,
+      "type": "image/png",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/assets/life-serif.ttf": {
+      "status": 200,
+      "type": "font/ttf",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/styles.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/app.js": {
+      "status": 200,
+      "type": "application/javascript",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/licenses/font-OFL.txt": {
+      "status": 200,
+      "type": "text/plain; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/SHA256SUMS.txt": {
+      "status": 200,
+      "type": "text/plain; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/robots.txt": {
+      "status": 200,
+      "type": "text/plain; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/this-file-does-not-exist": {
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "cache": "no-store"
+    },
+    "/releases/0.1.3/LIFE-OS-0.1.3.apk": {
+      "status": 200,
+      "bytes": 23011243,
+      "retained": true,
+      "sha256_verified": true
+    },
+    "/releases/0.1.4/LIFE-OS-0.1.4.apk": {
+      "status": 200,
+      "bytes": 23011243,
+      "retained": true,
+      "sha256_verified": true
+    },
+    "/releases/0.1.5/LIFE-OS-0.1.5.apk": {
+      "status": 200,
+      "bytes": 23031127,
+      "retained": true,
+      "sha256_verified": true
+    }
+  }
+}

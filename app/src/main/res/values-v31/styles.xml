@@ -2,8 +2,9 @@
     <style name="Theme.Life.Starting" parent="Theme.Life">
         <item name="android:windowBackground">@color/launch_paper</item>
         <item name="android:windowSplashScreenBackground">@color/launch_paper</item>
-        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launch</item>
+        <!-- A concrete transparent drawable prevents fallback to the app icon. -->
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/launch_placeholder</item>
         <item name="android:windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
-        <item name="android:windowSplashScreenBrandingImage">@drawable/launch_brand</item>
+        <item name="android:windowSplashScreenBrandingImage">@null</item>
     </style>
 </resources>

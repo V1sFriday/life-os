@@ -2,7 +2,7 @@
 
 一个轻量的原生 Android 时间与生活管理工具。记录时间的去向，安排事情的轻重，为眼前的事留一段专注。
 
-**当前版本：0.1.5 · Android 8.0（API 26）及以上**
+**当前版本：0.1.6 · Android 8.0（API 26）及以上**
 
 [下载安装](https://life-os-daily.pages.dev/) · [更新日志](CHANGELOG.md) · [构建说明](docs/building.md) · [测试记录](docs/test-record.md)
 
@@ -66,7 +66,7 @@ Kotlin、Jetpack Compose、Material 3、Lifecycle/ViewModel、Room、Coroutines/
 
 ## 验证与发布
 
-0.1.5 已通过 32 项 JVM 测试，并在 API 37 模拟器中验证启动、后台与进程恢复、配色持久化和真实在线覆盖升级；升级前后的分类、待办、记录与提醒设置一致。设备边界和原始验证范围见[测试记录](docs/test-record.md)。
+0.1.6 已通过 32 项 JVM 测试与 12 项数据库设备测试，并在 API 37 模拟器中验证单一品牌启动画面、后台与计时恢复、半透明活动卡，以及从 0.1.5 的真实在线覆盖升级；升级前后的分类、待办、记录与提醒设置一致。设备边界和原始验证范围见[测试记录](docs/test-record.md)。
 
 下载站与正式更新使用原签名。每次应用更新先完成本地实现、测试及真实预览，经维护者确认后再发布。推送源码不会自动发布 APK、修改在线更新文件或部署网站。详见[发布说明](docs/releasing.md)。
 

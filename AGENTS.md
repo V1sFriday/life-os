@@ -10,3 +10,4 @@
 - Keep one canonical rounded-square LIFE OS logo: native launch, app branding and website derive from ic_life.xml. Do not introduce a circular logo base. Ordinary cold entry auto-advances after about 650 ms; background return, restored activities, notification destinations and unfinished timers skip the custom presentation.
 
 - The Android Studio project lives at the repository root; website/ holds the download-site source and docs/ holds project documentation. APKs, local build outputs and raw test backups do not belong in Git.
+- Activity and quadrant information cards use a pale translucent white/color/white wash with soft white edge highlights, as in the approved sleep-card reference. Preserve category color strength without turning the cards into uniform filled blocks. This card treatment does not apply to button outlines.

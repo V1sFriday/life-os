@@ -19,8 +19,8 @@ android {
         applicationId = "cn.lifeos.app"
         minSdk = 26
         targetSdk = 37
-        versionCode = providers.gradleProperty("lifeos.versionCode").orElse("6").get().toInt()
-        versionName = providers.gradleProperty("lifeos.versionName").orElse("0.1.5").get()
+        versionCode = providers.gradleProperty("lifeos.versionCode").orElse("7").get().toInt()
+        versionName = providers.gradleProperty("lifeos.versionName").orElse("0.1.6").get()
         buildConfigField("String","DEFAULT_UPDATE_URL","\"$updateUrl\"")
         buildConfigField("boolean","IS_PREVIEW",previewBuild.toString())
         manifestPlaceholders["appLabel"] = if(previewBuild) "LIFE OS 预览" else "LIFE OS"

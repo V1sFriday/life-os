@@ -1,6 +1,0 @@
-<!-- Fractional insets scale with the system's enlarged foreground bounds.
-     Fixed dp insets would shrink proportionally and expose the icon to its mask. -->
-<inset xmlns:android="http://schemas.android.com/apk/res/android"
-    android:drawable="@drawable/ic_life"
-    android:insetLeft="35%" android:insetTop="35%"
-    android:insetRight="35%" android:insetBottom="35%"/>

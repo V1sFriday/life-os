@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "from_version": "0.1.5",
+  "to_version": "0.1.6",
+  "code": 7,
+  "device": "API 37 emulator-5554",
+  "method": "live Cloudflare HTTPS -> app verifier -> Android package installer -> JSON export comparison",
+  "equal": {
+    "categories": true,
+    "todos": true,
+    "entries": true,
+    "preferences": true
+  },
+  "counts": {
+    "categories": 7,
+    "todos": 1,
+    "entries": 5
+  },
+  "package_details": [
+    "versionCode=7 minSdk=26 targetSdk=37",
+    "versionName=0.1.6",
+    "installerPackageName=com.google.android.packageinstaller"
+  ],
+  "result": "PASS",
+  "network_path": "Temporary loopback CONNECT tunnel; Android retains end-to-end TLS validation. No physical-device transfer-speed claim.",
+  "public_manifest": {
+    "versionName": "0.1.6",
+    "versionCode": 7,
+    "sizeBytes": 23028795,
+    "sha256": "2127f09592f98cd916c89f719bea9321224f734c2f7900a6bc1b5dc76f333d1c"
+  },
+  "temporary_proxy_restored": "http_proxy=null; test reverse removed; loopback helper stopped"
+}

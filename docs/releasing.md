@@ -16,16 +16,16 @@
 
 ```powershell
 ./gradlew.bat :app:testDebugUnitTest :app:assembleRelease :app:lintDebug
-python tools/prepare_release.py --apk-url 'https://life-os-daily.pages.dev/releases/0.1.5/LIFE-OS-0.1.5.apk' --notes-file release-notes/0.1.5.txt
+python tools/prepare_release.py --apk-url 'https://life-os-daily.pages.dev/releases/0.1.6/LIFE-OS-0.1.6.apk' --notes-file release-notes/0.1.6.txt
 ```
 
-示例展示当前版本的路径格式。未来修复使用更高版本号，不得向已发布的 `0.1.5` 路径写入不同 APK。工具只生成本机 `release-output/`，不上传文件。
+示例展示当前版本的路径格式。未来修复使用更高版本号，不得向任何已发布的版本路径写入不同 APK。工具只生成本机 `release-output/`，不上传文件。
 
 Cloudflare Pages 使用项目 `life-os-daily` 的 Direct Upload。`website/build.py` 生成单独 `website/dist/` 与 `artifacts/` 下公开 ZIP，严格限制其中的文件种类。只上传这个公开目录或 ZIP。
 
 ## 版本文件
 
-已发布快照位于 [releases/manifests/0.1.5.json](../releases/manifests/0.1.5.json)。字段包括格式版本、包名、版本号、最低 API、APK URL、字节数、SHA-256 和更新说明。
+已发布快照位于 [releases/manifests/0.1.6.json](../releases/manifests/0.1.6.json)。字段包括格式版本、包名、版本号、最低 API、APK URL、字节数、SHA-256 和更新说明。
 
 `stable.json` 使用 `no-store`；带版本号的 APK 使用长期缓存。客户端保留标准 TLS 验证，限制响应大小与重定向次数，下载后核对包名、版本、摘要和原签名。安装仍由 Android 系统确认，正在专注时需先结束并保存。
 

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-06",
+  "status": "local preview, awaiting approval",
+  "package": "cn.lifeos.app.preview",
+  "device": "API 37 emulator, 1080x2400, 420dpi",
+  "build": "assembleDebug, assembleDebugAndroidTest and lintDebug passed; no distribution build",
+  "unit": {
+    "tests": 32,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "repository_device_tests": {
+    "tests": 12,
+    "failures": 0
+  },
+  "lint": {
+    "errors": 0,
+    "existing_warnings": 6
+  },
+  "startup": {
+    "cold": "only Compose branded screen, no system icon or bottom branding; manual frame inspection",
+    "background_return": "no custom startup replay",
+    "focus_return": "no custom startup replay",
+    "timer_recovery": "direct recovery confirmation, no custom startup replay",
+    "system_boundary": "Android starting surface is retained as same-color nonbranded transition; OEM animation and physical device behavior not tested"
+  },
+  "material": "pale translucent white/category/white wash with soft edge highlights on information cards; existing button and backdrop values retained",
+  "synthetic_data_unchanged": {
+    "Category": 7,
+    "Entry": 6,
+    "Todo": 4
+  },
+  "original_preview_files_restored_and_hash_verified": 4,
+  "database_schema_and_stored_category_palette": "unchanged",
+  "public_site_or_update_feed_changed": false,
+  "distribution_apk_built": false,
+  "preview_apk_sha256": "060f6eb5a443232af141539441efc67a3ba4ee65c7c408ca1e159d6fad3fb1c6"
+}

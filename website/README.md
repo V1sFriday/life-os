@@ -30,4 +30,4 @@ python -m http.server 8765 --bind 127.0.0.1 --directory website/dist
 
 当前每个正式 APK 约 22 MiB，低于 Pages 25 MiB 单文件限制。首次在新 clone 构建时，只含本机提供的版本；需保留旧下载路径时，先把已发布原 APK 放回 `dist/releases/对应版本/` 再打包，并核对摘要。
 
-当前站点与快照：[官网](https://life-os-daily.pages.dev/) · [公开核验记录](../docs/verification/public-0.1.5.json)。
+当前站点与快照：[官网](https://life-os-daily.pages.dev/) · [公开核验记录](../docs/verification/public-0.1.6.json)。

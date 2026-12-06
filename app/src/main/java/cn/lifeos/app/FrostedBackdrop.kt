@@ -53,8 +53,8 @@ val LocalFrostedScene=staticCompositionLocalOf<FrostedScene?> {null}
     }
 }
 
-/** Crop the shared blurred backdrop into this surface, then draw sharp foreground content. */
-@Composable fun Modifier.frostedFill(tint: Color, milk: Float=.12f, sheen: Float=.11f): Modifier {
+/** Crop the shared blurred backdrop; an optional card wash replaces the uniform tint. */
+@Composable fun Modifier.frostedFill(tint: Color, milk: Float=.12f, sheen: Float=.11f, colorWash: Brush?=null): Modifier {
     val scene=LocalFrostedScene.current
     val view=LocalView.current
     var screenPosition by remember {mutableStateOf(Offset.Zero)}
@@ -69,7 +69,7 @@ val LocalFrostedScene=staticCompositionLocalOf<FrostedScene?> {null}
         }
         val opacity=if(blurReady) milk else (milk+.12f).coerceAtMost(.4f)
         drawRect(Brush.verticalGradient(listOf(Color.White.copy(alpha=opacity*1.3f),Color.White.copy(alpha=opacity*.5f))))
-        drawRect(tint)
+        if(colorWash==null) drawRect(tint) else drawRect(colorWash)
         drawRect(Brush.radialGradient(listOf(Color.White.copy(alpha=sheen),Color.Transparent),
             center=Offset(size.width*.15f,0f),radius=size.width.coerceAtLeast(1f)))
         drawContent()
